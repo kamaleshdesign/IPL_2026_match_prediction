@@ -1,0 +1,22 @@
+[project]
+name = "ipl-ml-model"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "fastapi>=0.135.3",
+    "gunicorn==19.9.0",
+    "ipykernel>=7.2.0",
+    "joblib>=1.5.3",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.4",
+    "pandas>=3.0.2",
+    "requests>=2.33.1",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "uvicorn>=0.43.0",
+    "xgboost>=3.2.0",
+]
