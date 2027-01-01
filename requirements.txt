@@ -7,3 +7,8 @@ fastapi
 uvicorn
 gunicorn==19.9.0
 ipykernel
+beautifulsoup4
+joblib
+lightgbm
+requests
+xgboost

@@ -1,7 +1,7 @@
 [project]
 name = "ipl-ml-model"
 version = "0.1.0"
-description = "Add your description here"
+description = "Machine learning predictions for IPL 2026 matches"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

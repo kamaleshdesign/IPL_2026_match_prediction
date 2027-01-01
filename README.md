@@ -99,12 +99,18 @@ python src/models/predict_playoffs.py
 ```
 
 ## 🔮 Generate Match-by-Match Predictions
-Ensure `IPL_2026_Schedule.csv` is present in the root directory.
+The schedule is read from `data/processed/IPL_2026_Schedule.csv`.
 
 Generating weekly snapshots via `predict_weekly.py` will display them beautifully to the console showing dynamically calculated metrics like `NRR` and Win-Loss ratios. It will also generate CSV outputs.
 
 Output artifact example:
 - `predictions_2026.csv`
+
+## ✅ Tests
+```bash
+python -m unittest discover tests
+```
+They check the saved schedule, predictions and model mappings, not model accuracy.
 
 ## ⚖️ License
 MIT License
