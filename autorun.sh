@@ -5,7 +5,7 @@ echo "   🏏 IPL 2026 Prediction Pipeline Auto-Run"
 echo "==============================================="
 
 # Navigate to the correct directory just in case it's run from elsewhere
-cd "/Users/kamaleshs/Documents/Ipl ML model"
+cd "$(dirname "$0")" || exit 1
 
 echo "0️⃣  Auto-fetching Latest Match Results from Wikipedia..."
 python src/data_collection/fetch_results.py
